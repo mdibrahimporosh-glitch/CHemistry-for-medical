@@ -1,0 +1,8 @@
+{
+  "name": "MedChem Master — রসায়ন শীর্ষ ৩ অধ্যায়",
+  "description": "বাংলাদেশ মেডিকেল ভর্তি পরীক্ষার (MBBS/MAT/DAT) জন্য ১০০% অফলাইন-রেডি রসায়ন শীর্ষ ৩ অধ্যায়ের শর্টকাট নোট, ক্যালকুলেটর-ফ্রি চিটশিট ও ইনফিনিট প্র্যাকটিস অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

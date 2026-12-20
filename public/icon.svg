@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#181715" />
+  <rect x="28" y="28" width="456" height="456" rx="76" fill="#211F1C" stroke="#33302B" stroke-width="8" />
+  <!-- Erlenmeyer Flask Silhouette -->
+  <path
+    d="M210 124 H302 M224 124 V196 L142 346 C132 364 145 386 166 386 H346 C367 386 380 364 370 346 L288 196 V124"
+    fill="none"
+    stroke="#E8E2D5"
+    stroke-width="20"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Warm Sage Solution -->
+  <path
+    d="M174 302 H338 L360 344 C366 356 357 372 343 372 H169 C155 372 146 356 152 344 Z"
+    fill="#5FA892"
+  />
+  <!-- Warm Amber Bubbles -->
+  <circle cx="228" cy="272" r="14" fill="#D9A05B" />
+  <circle cx="274" cy="244" r="10" fill="#D9A05B" />
+  <circle cx="256" cy="336" r="11" fill="#181715" opacity="0.35" />
+</svg>

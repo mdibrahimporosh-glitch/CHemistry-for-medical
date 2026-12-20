@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Eye-Comfort Warm Palette (Zero Blue-Light Glare, Zero #000000, Zero #FFFFFF)
+  Light Mode: Kindle Warm Paper (#F5F0E6)
+  Dark Mode (Default): Warm Charcoal (#181715)
+*/
+:root {
+  --bg-canvas: #f5f0e6;
+  --bg-card: #faf7f0;
+  --bg-subtle: #efe9dc;
+  --bg-hover: #eae2d2;
+  --border-hairline: #e3dac9;
+  --border-strong: #cfc4ae;
+  --text-primary: #26231f;
+  --text-secondary: #5f574b;
+  --text-muted: #786f62;
+
+  /* Muted accessible accents on Warm Paper */
+  --accent-sage: #377b67;
+  --accent-sage-soft: #e4efe9;
+  --accent-sage-border: #b8d5c9;
+  --accent-amber: #9c6621;
+  --accent-amber-soft: #f5ebd8;
+  --accent-amber-border: #e0c89f;
+  --accent-terracotta: #ad4941;
+  --accent-terracotta-soft: #f5e5e3;
+  --accent-terracotta-border: #dfb8b4;
+
+  --btn-primary-bg: #377b67;
+  --btn-primary-hover: #2d6856;
+  --btn-primary-text: #faf7f0;
+  --btn-amber-bg: #a36a22;
+  --btn-amber-hover: #8d5a1a;
+  --btn-amber-text: #faf7f0;
+}
+
+.dark {
+  --bg-canvas: #181715;
+  --bg-card: #211f1c;
+  --bg-subtle: #282521;
+  --bg-hover: #2f2c27;
+  --border-hairline: #33302b;
+  --border-strong: #46413a;
+  --text-primary: #e8e2d5;
+  --text-secondary: #aba396;
+  --text-muted: #8c8478;
+
+  /* Muted pastel eye-comfort accents on Warm Charcoal */
+  --accent-sage: #5fa892;
+  --accent-sage-soft: #212c28;
+  --accent-sage-border: #334a42;
+  --accent-amber: #d9a05b;
+  --accent-amber-soft: #2c261d;
+  --accent-amber-border: #4a3d2b;
+  --accent-terracotta: #d4726a;
+  --accent-terracotta-soft: #2d2120;
+  --accent-terracotta-border: #4f3533;
+
+  --btn-primary-bg: #5fa892;
+  --btn-primary-hover: #6db59f;
+  --btn-primary-text: #181715;
+  --btn-amber-bg: #d9a05b;
+  --btn-amber-hover: #e2ad6c;
+  --btn-amber-text: #181715;
+}
+
+@layer base {
+  html {
+    font-family: 'Hind Siliguri', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-size: 17px;
+    line-height: 1.78;
+    letter-spacing: 0.005em;
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  .dark body {
+    letter-spacing: 0.012em;
+  }
+
+  code,
+  .font-chem {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 2px solid var(--accent-sage);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
